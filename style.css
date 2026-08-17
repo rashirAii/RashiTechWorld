@@ -808,17 +808,6 @@ section {
     margin-bottom: 40px;
 }
 
-.canvas-wrapper {
-    background: #030712;
-    border: 1px solid var(--border-cyan);
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
 .sim-controls {
     display: flex;
     flex-wrap: wrap;
@@ -1050,3 +1039,137 @@ footer span {
         display: none;
     }
 }
+
+/* ==========================================================================
+   SIMPLE & ELEGANT LAUNCHING LOGO PRELOADER
+   ========================================================================== */
+body.loading-active {
+    overflow: hidden !important;
+}
+
+#launch-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #030712;
+    background: radial-gradient(circle at center, #0f172a 0%, #030712 100%);
+    cursor: pointer;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), filter 0.6s ease, visibility 0.6s;
+}
+
+#launch-overlay.launch-hide {
+    opacity: 0;
+    filter: blur(10px);
+    transform: scale(1.05);
+    pointer-events: none;
+    visibility: hidden;
+}
+
+.simple-launch-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    text-align: center;
+    animation: simpleFadeIn 0.6s ease-out forwards;
+}
+
+@keyframes simpleFadeIn {
+    0% { opacity: 0; transform: scale(0.95); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+/* Minimalist Glowing Java Logo */
+.simple-logo-box {
+    position: relative;
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+}
+
+.simple-logo-box i {
+    font-size: 3.8rem;
+    color: var(--accent-orange);
+    filter: drop-shadow(0 0 18px rgba(249, 115, 22, 0.8));
+    animation: logoGlowPulse 2s ease-in-out infinite alternate;
+}
+
+.simple-pulse-ring {
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    border: 2px solid rgba(249, 115, 22, 0.4);
+    border-radius: 50%;
+    animation: minimalPulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    pointer-events: none;
+}
+
+@keyframes logoGlowPulse {
+    0% { transform: scale(1); filter: drop-shadow(0 0 14px rgba(249, 115, 22, 0.6)); }
+    100% { transform: scale(1.06); filter: drop-shadow(0 0 26px rgba(249, 115, 22, 0.95)) drop-shadow(0 0 10px rgba(56, 189, 248, 0.6)); }
+}
+
+@keyframes minimalPulse {
+    0% { transform: scale(0.9); opacity: 0.8; }
+    100% { transform: scale(1.45); opacity: 0; }
+}
+
+/* Minimalist Typography */
+.simple-launch-title {
+    font-family: var(--font-sans);
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: 5px;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.simple-launch-subtitle {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--accent-cyan);
+    letter-spacing: 2px;
+    opacity: 0.9;
+}
+
+/* Thin Sleek Progress Line */
+.simple-progress-bar {
+    width: 160px;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-top: 0.8rem;
+}
+
+.simple-progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent-orange), var(--accent-cyan));
+    box-shadow: 0 0 10px var(--accent-orange);
+    border-radius: 3px;
+    transition: width 0.1s linear;
+}
+
+.simple-click-hint {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+    margin-top: 0.3rem;
+    opacity: 0.6;
+}
+
+

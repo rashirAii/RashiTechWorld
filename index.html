@@ -6,15 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rashi Rai | 3D GitHub Cosmos Java Developer Portfolio</title>
 
-    <meta name="description"
-        content="Portfolio of Rashi Rai - Java Software Developer & Data Science Student at Axis Institute. Specializing in Core Java, Spring Boot, Object-Oriented Architecture, SQL/DBMS, Machine Learning (SVM, Decision Trees), and Big Data (Hadoop).">
-    <meta name="keywords"
-        content="Rashi Rai, Java Developer, GitHub Cosmos, Portfolio, Data Science, Axis Institute, Spring Boot, Machine Learning, Hadoop, Kanpur">
+    <meta name="description" content="Portfolio of Rashi Rai - Java Software Developer & Data Science Student at Axis Institute. Specializing in Core Java, Spring Boot, Object-Oriented Architecture, SQL/DBMS, Machine Learning (SVM, Decision Trees), and Big Data (Hadoop).">
+    <meta name="keywords" content="Rashi Rai, Java Developer, GitHub Cosmos, Portfolio, Data Science, Axis Institute, Spring Boot, Machine Learning, Hadoop, Kanpur">
     <meta name="author" content="Rashi Rai">
 
     <!-- FontAwesome icons & Google Fonts -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+    
     <!-- Custom GitHub Cosmos / Glassmorphism Styles -->
     <link rel="stylesheet" href="style.css">
 
@@ -24,6 +22,25 @@
 
 <body>
 
+    <!-- Simple Launching Logo Preloader -->
+    <div id="launch-overlay" title="Click to launch portfolio">
+        <div class="simple-launch-content">
+            <div class="simple-logo-box">
+                <i class="fab fa-java"></i>
+                <div class="simple-pulse-ring"></div>
+            </div>
+
+            <div class="simple-launch-title">RASHI RAI</div>
+            <div class="simple-launch-subtitle">3D JAVA & DATA SCIENCE PORTFOLIO</div>
+
+            <div class="simple-progress-bar">
+                <div id="launch-progress-fill" class="simple-progress-fill"></div>
+            </div>
+
+            <div class="simple-click-hint">Click anywhere to skip</div>
+        </div>
+    </div>
+
     <!-- WebGL 3D Background Canvas -->
     <div id="webgl-canvas-container">
         <canvas id="webgl-canvas"></canvas>
@@ -31,7 +48,7 @@
 
     <!-- Navigation Header -->
     <header id="main-header">
-        <div class="logo-brand">
+        <div class="logo-brand" style="cursor: pointer;" onclick="relaunchLogo()" title="Click to re-play Launching Logo">
             <i class="fab fa-java" style="color: var(--accent-orange);"></i>
             <span>RASHI</span>.JAVA()
         </div>
@@ -47,6 +64,9 @@
             </ul>
         </nav>
         <div class="nav-actions">
+            <button class="icon-btn" id="relaunch-btn" title="Re-play Launching Logo" onclick="relaunchLogo()">
+                <i class="fas fa-play-circle"></i>
+            </button>
             <button class="icon-btn" id="audio-toggle" title="Toggle Sound FX" onclick="toggleAudio()">
                 <i class="fas fa-volume-up" id="audio-icon"></i>
             </button>
@@ -69,9 +89,7 @@
             <h1>Hi, I'm <span class="name-highlight">Rashi Rai</span></h1>
             <div class="hero-subtitle">&gt; Java Software Developer & Data Scientist</div>
             <p class="hero-description">
-                Computer Science & Data Science student at Axis Institute. Specializing in Core Java, Object-Oriented
-                Software Engineering, Spring Architecture, SQL/DBMS Performance Tuning, Machine Learning algorithms
-                (SVM, Decision Trees), and Distributed Big Data Processing.
+                Computer Science & Data Science student at Axis Institute. Specializing in Core Java, Object-Oriented Software Engineering, Spring Architecture, SQL/DBMS Performance Tuning, Machine Learning algorithms (SVM, Decision Trees), and Distributed Big Data Processing.
             </p>
             <div class="btn-group">
                 <a href="#simulators" class="btn-cyber btn-cyber-primary" onclick="navTo('simulators')">
@@ -90,7 +108,7 @@
     <!-- About & Academic Section -->
     <section id="about">
         <div class="section-header">
-
+            <span class="tag">// EDUCATION & BACKGROUND</span>
             <h2>About Me</h2>
         </div>
 
@@ -98,14 +116,10 @@
             <div class="glass-card about-text">
                 <h3>Academic & Technical Profile</h3>
                 <p style="margin-top: 15px;">
-                    I am currently pursuing my <strong>B.Tech in Computer Science and Data Science at Axis
-                        Institute</strong> in Kanpur, Uttar Pradesh, India.
+                    I am currently pursuing my <strong>B.Tech in Computer Science and Data Science at Axis Institute</strong> in Kanpur, Uttar Pradesh, India. 
                 </p>
                 <p>
-                    My technical expertise focuses on combining robust **Java Enterprise & Object-Oriented
-                    Architecture** with modern Data Science & Machine Learning workflows. I am passionate about writing
-                    clean, memory-optimized Java code, executing complex database queries, and architecting distributed
-                    Big Data solutions.
+                    My technical expertise focuses on combining robust **Java Enterprise & Object-Oriented Architecture** with modern Data Science & Machine Learning workflows. I am passionate about writing clean, memory-optimized Java code, executing complex database queries, and architecting distributed Big Data solutions.
                 </p>
 
                 <div class="stat-cards-container">
@@ -128,30 +142,24 @@
                 <h3>Core Engineering Principles</h3>
                 <ul style="list-style: none; margin-top: 15px; display: flex; flex-direction: column; gap: 15px;">
                     <li style="display: flex; gap: 12px; align-items: flex-start;">
-                        <i class="fab fa-java"
-                            style="color: var(--accent-orange); font-size: 1.3rem; margin-top: 3px;"></i>
+                        <i class="fab fa-java" style="color: var(--accent-orange); font-size: 1.3rem; margin-top: 3px;"></i>
                         <div>
                             <strong>Object-Oriented & Java Architecture</strong>
-                            <p style="font-size: 0.9rem; color: var(--text-muted);">Designing reusable, maintainable
-                                Java software systems adhering to SOLID principles.</p>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Designing reusable, maintainable Java software systems adhering to SOLID principles.</p>
                         </div>
                     </li>
                     <li style="display: flex; gap: 12px; align-items: flex-start;">
-                        <i class="fas fa-brain"
-                            style="color: var(--accent-purple); font-size: 1.3rem; margin-top: 3px;"></i>
+                        <i class="fas fa-brain" style="color: var(--accent-purple); font-size: 1.3rem; margin-top: 3px;"></i>
                         <div>
                             <strong>Machine Learning Engineering</strong>
-                            <p style="font-size: 0.9rem; color: var(--text-muted);">Developing and tuning high-precision
-                                predictive models using Support Vector Machines and Decision Trees.</p>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Developing and tuning high-precision predictive models using Support Vector Machines and Decision Trees.</p>
                         </div>
                     </li>
                     <li style="display: flex; gap: 12px; align-items: flex-start;">
-                        <i class="fas fa-network-wired"
-                            style="color: var(--accent-cyan); font-size: 1.3rem; margin-top: 3px;"></i>
+                        <i class="fas fa-network-wired" style="color: var(--accent-cyan); font-size: 1.3rem; margin-top: 3px;"></i>
                         <div>
                             <strong>Distributed Big Data Workflows</strong>
-                            <p style="font-size: 0.9rem; color: var(--text-muted);">Architecting cluster batch
-                                processing pipelines using Hadoop HDFS & MapReduce.</p>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Architecting cluster batch processing pipelines using Hadoop HDFS & MapReduce.</p>
                         </div>
                     </li>
                 </ul>
@@ -162,7 +170,7 @@
     <!-- Java JShell Terminal Section -->
     <section id="terminal-section">
         <div class="section-header">
-
+            <span class="tag">// INTERACTIVE JAVA REPL</span>
             <h2>Java JShell & GitHub CLI</h2>
         </div>
 
@@ -174,15 +182,12 @@
                     <span class="term-btn maximize"></span>
                 </div>
                 <div class="terminal-title">jshell - OpenJDK 21.0.2 (rashi@java-cosmos)</div>
-                <div style="font-size: 0.75rem; color: var(--accent-emerald); font-family: var(--font-mono);">JVM ACTIVE
-                </div>
+                <div style="font-size: 0.75rem; color: var(--accent-emerald); font-family: var(--font-mono);">JVM ACTIVE</div>
             </div>
             <div id="terminal-output"></div>
             <form id="terminal-form">
                 <span class="prompt-symbol">rashi@java-cosmos:~$</span>
-                <input type="text" id="terminal-input"
-                    placeholder="Type a command (e.g. 'help', 'java', 'skills', 'projects', 'gc', 'warp')..."
-                    autocomplete="off" spellcheck="false">
+                <input type="text" id="terminal-input" placeholder="Type a command (e.g. 'help', 'java', 'skills', 'projects', 'gc', 'warp')..." autocomplete="off" spellcheck="false">
             </form>
         </div>
     </section>
@@ -190,7 +195,7 @@
     <!-- Interactive Technical Skills Section -->
     <section id="skills">
         <div class="section-header">
-
+            <span class="tag">// INTERACTIVE SKILLS ENGINE</span>
             <h2>Technical Expertise & Code Matrix</h2>
         </div>
 
@@ -215,10 +220,9 @@
 
         <!-- Interactive Skills Grid -->
         <div class="skills-grid" id="interactive-skills-grid">
-
+            
             <!-- Skill 1: Core Java 21 & Spring Boot -->
-            <div class="glass-card skill-card interactive-skill-card" data-category="java"
-                onclick="openSkillInspector('java-spring')">
+            <div class="glass-card skill-card interactive-skill-card" data-category="java" onclick="openSkillInspector('java-spring')">
                 <div class="skill-card-top">
                     <div class="skill-icon" style="color: var(--accent-orange); border-color: var(--border-orange);">
                         <i class="fab fa-java"></i>
@@ -226,12 +230,10 @@
                     <span class="skill-level-badge">LEVEL 95%</span>
                 </div>
                 <h3>Core Java 21 & Spring Boot</h3>
-                <p>Enterprise Java architecture, Multithreading, JVM Garbage Collection tuning, REST Microservices, and
-                    Spring Data JPA.</p>
-
+                <p>Enterprise Java architecture, Multithreading, JVM Garbage Collection tuning, REST Microservices, and Spring Data JPA.</p>
+                
                 <div class="skill-progress-wrapper">
-                    <div class="skill-progress-bar"
-                        style="width: 95%; background: linear-gradient(90deg, var(--accent-orange), #ff9800);"></div>
+                    <div class="skill-progress-bar" style="width: 95%; background: linear-gradient(90deg, var(--accent-orange), #ff9800);"></div>
                 </div>
 
                 <div class="skill-card-action">
@@ -241,8 +243,7 @@
             </div>
 
             <!-- Skill 2: Data Structures & Algorithms -->
-            <div class="glass-card skill-card interactive-skill-card" data-category="java"
-                onclick="openSkillInspector('dsa')">
+            <div class="glass-card skill-card interactive-skill-card" data-category="java" onclick="openSkillInspector('dsa')">
                 <div class="skill-card-top">
                     <div class="skill-icon" style="color: var(--accent-cyan); border-color: var(--border-cyan);">
                         <i class="fas fa-project-diagram"></i>
@@ -250,12 +251,10 @@
                     <span class="skill-level-badge">LEVEL 92%</span>
                 </div>
                 <h3>Data Structures & Algorithms</h3>
-                <p>Binary Search Trees, Graph Traversal (DFS/BFS), Dynamic Programming, Space/Time Complexity Analysis
-                    $O(N \log N)$.</p>
+                <p>Binary Search Trees, Graph Traversal (DFS/BFS), Dynamic Programming, Space/Time Complexity Analysis $O(N \log N)$.</p>
 
                 <div class="skill-progress-wrapper">
-                    <div class="skill-progress-bar"
-                        style="width: 92%; background: linear-gradient(90deg, var(--accent-cyan), #0284c7);"></div>
+                    <div class="skill-progress-bar" style="width: 92%; background: linear-gradient(90deg, var(--accent-cyan), #0284c7);"></div>
                 </div>
 
                 <div class="skill-card-action">
@@ -265,8 +264,7 @@
             </div>
 
             <!-- Skill 3: Machine Learning (SVM & Decision Trees) -->
-            <div class="glass-card skill-card interactive-skill-card" data-category="ml"
-                onclick="openSkillInspector('ml-algo')">
+            <div class="glass-card skill-card interactive-skill-card" data-category="ml" onclick="openSkillInspector('ml-algo')">
                 <div class="skill-card-top">
                     <div class="skill-icon" style="color: var(--accent-purple); border-color: var(--border-purple);">
                         <i class="fas fa-brain"></i>
@@ -274,12 +272,10 @@
                     <span class="skill-level-badge">LEVEL 88%</span>
                 </div>
                 <h3>ML: SVM & Decision Trees</h3>
-                <p>Supervised pattern classification, hyperparameter tuning, Kernel tricks, Gini Impurity, and
-                    Scikit-learn pipelines.</p>
+                <p>Supervised pattern classification, hyperparameter tuning, Kernel tricks, Gini Impurity, and Scikit-learn pipelines.</p>
 
                 <div class="skill-progress-wrapper">
-                    <div class="skill-progress-bar"
-                        style="width: 88%; background: linear-gradient(90deg, var(--accent-purple), #7e22ce);"></div>
+                    <div class="skill-progress-bar" style="width: 88%; background: linear-gradient(90deg, var(--accent-purple), #7e22ce);"></div>
                 </div>
 
                 <div class="skill-card-action">
@@ -289,22 +285,18 @@
             </div>
 
             <!-- Skill 4: SQL & DBMS Architecture -->
-            <div class="glass-card skill-card interactive-skill-card" data-category="db"
-                onclick="openSkillInspector('sql-dbms')">
+            <div class="glass-card skill-card interactive-skill-card" data-category="db" onclick="openSkillInspector('sql-dbms')">
                 <div class="skill-card-top">
-                    <div class="skill-icon"
-                        style="color: var(--accent-emerald); border-color: rgba(16, 185, 129, 0.3);">
+                    <div class="skill-icon" style="color: var(--accent-emerald); border-color: rgba(16, 185, 129, 0.3);">
                         <i class="fas fa-database"></i>
                     </div>
                     <span class="skill-level-badge">LEVEL 90%</span>
                 </div>
                 <h3>SQL & DBMS Query Tuning</h3>
-                <p>ACID Transactions, Relational Schema Normalization, B-Tree Indexing, Complex Joins, and Power BI
-                    Performance Monitors.</p>
+                <p>ACID Transactions, Relational Schema Normalization, B-Tree Indexing, Complex Joins, and Power BI Performance Monitors.</p>
 
                 <div class="skill-progress-wrapper">
-                    <div class="skill-progress-bar"
-                        style="width: 90%; background: linear-gradient(90deg, var(--accent-emerald), #059669);"></div>
+                    <div class="skill-progress-bar" style="width: 90%; background: linear-gradient(90deg, var(--accent-emerald), #059669);"></div>
                 </div>
 
                 <div class="skill-card-action">
@@ -314,8 +306,7 @@
             </div>
 
             <!-- Skill 5: Big Data (Hadoop HDFS & MapReduce) -->
-            <div class="glass-card skill-card interactive-skill-card" data-category="bigdata"
-                onclick="openSkillInspector('big-data')">
+            <div class="glass-card skill-card interactive-skill-card" data-category="bigdata" onclick="openSkillInspector('big-data')">
                 <div class="skill-card-top">
                     <div class="skill-icon" style="color: #eab308; border-color: rgba(234, 179, 8, 0.3);">
                         <i class="fas fa-server"></i>
@@ -323,12 +314,10 @@
                     <span class="skill-level-badge">LEVEL 84%</span>
                 </div>
                 <h3>Hadoop HDFS & MapReduce</h3>
-                <p>Distributed block storage architecture, YARN cluster resource scheduling, parallel Mapper/Reducer
-                    batch execution.</p>
+                <p>Distributed block storage architecture, YARN cluster resource scheduling, parallel Mapper/Reducer batch execution.</p>
 
                 <div class="skill-progress-wrapper">
-                    <div class="skill-progress-bar"
-                        style="width: 84%; background: linear-gradient(90deg, #eab308, #ca8a04);"></div>
+                    <div class="skill-progress-bar" style="width: 84%; background: linear-gradient(90deg, #eab308, #ca8a04);"></div>
                 </div>
 
                 <div class="skill-card-action">
@@ -338,8 +327,7 @@
             </div>
 
             <!-- Skill 6: Object-Oriented Design & Patterns -->
-            <div class="glass-card skill-card interactive-skill-card" data-category="java"
-                onclick="openSkillInspector('oop-design')">
+            <div class="glass-card skill-card interactive-skill-card" data-category="java" onclick="openSkillInspector('oop-design')">
                 <div class="skill-card-top">
                     <div class="skill-icon" style="color: var(--accent-pink); border-color: rgba(236, 72, 153, 0.3);">
                         <i class="fas fa-cubes"></i>
@@ -347,12 +335,10 @@
                     <span class="skill-level-badge">LEVEL 94%</span>
                 </div>
                 <h3>OOP & Software Design Patterns</h3>
-                <p>SOLID Engineering principles, Factory/Singleton Patterns, Polymorphism, Abstraction, and Clean
-                    Architecture.</p>
+                <p>SOLID Engineering principles, Factory/Singleton Patterns, Polymorphism, Abstraction, and Clean Architecture.</p>
 
                 <div class="skill-progress-wrapper">
-                    <div class="skill-progress-bar"
-                        style="width: 94%; background: linear-gradient(90deg, var(--accent-pink), #be185d);"></div>
+                    <div class="skill-progress-bar" style="width: 94%; background: linear-gradient(90deg, var(--accent-pink), #be185d);"></div>
                 </div>
 
                 <div class="skill-card-action">
@@ -374,21 +360,18 @@
                 </div>
                 <button class="modal-close-btn" onclick="closeSkillInspector(null)">&times;</button>
             </div>
-
+            
             <div class="modal-body">
                 <div class="modal-badge-row">
                     <span id="modal-category" class="tag-badge">Java Backend</span>
-                    <span id="modal-proficiency" class="tag-badge" style="color: var(--accent-emerald);">Proficiency:
-                        95%</span>
+                    <span id="modal-proficiency" class="tag-badge" style="color: var(--accent-emerald);">Proficiency: 95%</span>
                     <span class="tag-badge">Verified Code Pattern</span>
                 </div>
                 <p id="modal-desc" class="modal-description">
-                    Expertise in developing scalable Java 21 enterprise backend microservices adhering to clean OOP
-                    principles and high-throughput thread pool concurrency.
+                    Expertise in developing scalable Java 21 enterprise backend microservices adhering to clean OOP principles and high-throughput thread pool concurrency.
                 </p>
 
-                <h4
-                    style="margin-top: 15px; margin-bottom: 8px; color: var(--accent-cyan); font-family: var(--font-mono);">
+                <h4 style="margin-top: 15px; margin-bottom: 8px; color: var(--accent-cyan); font-family: var(--font-mono);">
                     <i class="fas fa-code"></i> Implementation Code Preview:
                 </h4>
                 <pre class="modal-code-block"><code id="modal-code">// Loading Java Code Sample...</code></pre>
@@ -405,7 +388,7 @@
     <!-- Projects Section -->
     <section id="projects">
         <div class="section-header">
-
+            <span class="tag">// PORTFOLIO SHOWCASE</span>
             <h2>Featured Projects</h2>
         </div>
 
@@ -413,13 +396,9 @@
             <!-- Project 1 -->
             <div class="glass-card project-card">
                 <div class="project-top">
-                    <div
-                        style="color: var(--accent-orange); font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 8px;">
-                        [PROJECT 01]</div>
+                    <div style="color: var(--accent-orange); font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 8px;">[PROJECT 01]</div>
                     <h3>DBMS Monitor Dashboard</h3>
-                    <p>An interactive monitoring tool built using Power BI & SQL to track and visualize real-time
-                        database performance metrics, query response latencies, active server connections, and index
-                        cache efficiency.</p>
+                    <p>An interactive monitoring tool built using Power BI & SQL to track and visualize real-time database performance metrics, query response latencies, active server connections, and index cache efficiency.</p>
                 </div>
                 <div class="project-footer">
                     <div class="skill-tags">
@@ -436,12 +415,9 @@
             <!-- Project 2 -->
             <div class="glass-card project-card">
                 <div class="project-top">
-                    <div
-                        style="color: var(--accent-purple); font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 8px;">
-                        [PROJECT 02]</div>
+                    <div style="color: var(--accent-purple); font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 8px;">[PROJECT 02]</div>
                     <h3>ML Prediction Model</h3>
-                    <p>Developed high-accuracy predictive classification models utilizing Support Vector Machines (SVM)
-                        and Decision Tree algorithms for pattern recognition and dataset feature importance ranking.</p>
+                    <p>Developed high-accuracy predictive classification models utilizing Support Vector Machines (SVM) and Decision Tree algorithms for pattern recognition and dataset feature importance ranking.</p>
                 </div>
                 <div class="project-footer">
                     <div class="skill-tags">
@@ -458,13 +434,9 @@
             <!-- Project 3 -->
             <div class="glass-card project-card">
                 <div class="project-top">
-                    <div
-                        style="color: var(--accent-cyan); font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 8px;">
-                        [PROJECT 03]</div>
+                    <div style="color: var(--accent-cyan); font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 8px;">[PROJECT 03]</div>
                     <h3>Big Data Architecture</h3>
-                    <p>Designed an end-to-end distributed data processing workflow using the Hadoop ecosystem, including
-                        HDFS block storage distribution, parallel MapReduce execution, and YARN cluster resource
-                        scheduling.</p>
+                    <p>Designed an end-to-end distributed data processing workflow using the Hadoop ecosystem, including HDFS block storage distribution, parallel MapReduce execution, and YARN cluster resource scheduling.</p>
                 </div>
                 <div class="project-footer">
                     <div class="skill-tags">
@@ -481,22 +453,20 @@
         </div>
     </section>
 
-    <!-- ENHANCED Interactive Simulators Section -->
+    <!-- Interactive Simulators Section -->
     <section id="simulators">
         <div class="section-header">
-
-            <h2>Java & CS Live Simulators</h2>
+            <span class="tag">// HANDS-ON DEMOS</span>
+            <h2>Interactive Java & CS Simulators</h2>
         </div>
 
-        <!-- 1. Java JVM & Garbage Collection Simulator with Live Canvas -->
+        <!-- Java JVM & Garbage Collection Simulator -->
         <div class="simulator-box">
-            <div
-                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 10px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 10px;">
                 <h3 style="font-size: 1.4rem; color: var(--accent-orange);">
                     <i class="fab fa-java"></i> 1. Java JVM Heap & Garbage Collector Engine
                 </h3>
-                <button class="btn-cyber btn-cyber-primary" id="run-gc-btn"
-                    style="padding: 8px 18px; font-size: 0.85rem;">
+                <button class="btn-cyber btn-cyber-primary" id="run-gc-btn" style="padding: 8px 18px; font-size: 0.85rem;">
                     <i class="fas fa-broom"></i> Trigger System.gc()
                 </button>
             </div>
@@ -512,48 +482,37 @@
                 </div>
             </div>
 
-            <div class="sim-display">
-                <!-- Live Canvas visualizing Eden & Survivor Objects -->
-                <div class="canvas-wrapper">
-                    <canvas id="jvm-canvas" width="360" height="160"></canvas>
+            <div class="sim-metrics" style="grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));">
+                <div class="metric-card">
+                    <div class="stat-label">Used Heap Space</div>
+                    <div class="metric-val" id="jvm-used-heap" style="color: var(--accent-orange);">1,840 MB / 4096 MB</div>
                 </div>
-
-                <div class="sim-metrics">
-                    <div class="metric-card">
-                        <div class="stat-label">Used Heap Space</div>
-                        <div class="metric-val" id="jvm-used-heap" style="color: var(--accent-orange);">1,840 MB / 4096
-                            MB</div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="stat-label">GC Total Runs</div>
-                        <div class="metric-val" id="jvm-gc-count" style="color: var(--accent-cyan);">14 GCs</div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="stat-label">Average GC Pause</div>
-                        <div class="metric-val" id="jvm-gc-latency">4.2 ms</div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="stat-label">JVM Memory State</div>
-                        <div class="metric-val" style="color: var(--accent-emerald); font-size: 1.2rem;">HEALTHY</div>
-                    </div>
+                <div class="metric-card">
+                    <div class="stat-label">GC Total Runs</div>
+                    <div class="metric-val" id="jvm-gc-count" style="color: var(--accent-cyan);">12 GCs</div>
+                </div>
+                <div class="metric-card">
+                    <div class="stat-label">Average GC Pause</div>
+                    <div class="metric-val" id="jvm-gc-latency">4.2 ms</div>
+                </div>
+                <div class="metric-card">
+                    <div class="stat-label">JVM Memory State</div>
+                    <div class="metric-val" style="color: var(--accent-emerald); font-size: 1.2rem;">HEALTHY</div>
                 </div>
             </div>
 
-            <div id="jvm-status"
-                style="font-family: var(--font-mono); font-size: 0.9rem; color: var(--accent-cyan); text-align: center; margin-top: 15px;">
-                JVM G1GC Active • Live Particle Sweep in Eden Space...
+            <div id="jvm-status" style="font-family: var(--font-mono); font-size: 0.9rem; color: var(--accent-cyan); text-align: center; margin-top: 15px;">
+                JVM G1GC Active • Monitoring Eden & Survivor space...
             </div>
         </div>
 
-        <!-- 2. ML Decision Boundary Simulator with Clickable Point Placement -->
+        <!-- ML Decision Boundary Simulator -->
         <div class="simulator-box">
-            <div
-                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; flex-wrap: wrap; gap: 10px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 10px;">
                 <h3 style="font-size: 1.4rem; color: var(--accent-purple);">
                     <i class="fas fa-brain"></i> 2. ML Decision Boundary Engine
                 </h3>
-                <span style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--accent-emerald);">💡 CLICK
-                    CANVAS TO PLACE CUSTOM DATA POINTS!</span>
+                <span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-emerald);">LIVE CANVAS PREVIEW</span>
             </div>
 
             <div class="sim-controls">
@@ -565,15 +524,7 @@
                     </select>
                 </div>
                 <div class="control-group">
-                    <label for="ml-class-toggle">Placement Class:</label>
-                    <select id="ml-class-toggle">
-                        <option value="1">Class A (Purple Circle)</option>
-                        <option value="-1">Class B (Cyan Circle)</option>
-                    </select>
-                </div>
-                <div class="control-group">
-                    <label for="ml-param">Model Regularization (C / Depth): <span id="ml-param-val"
-                            style="color:#fff;">5</span></label>
+                    <label for="ml-param">Model Regularization (C / Depth): <span id="ml-param-val" style="color:#fff;">5</span></label>
                     <input type="range" id="ml-param" min="1" max="10" value="5">
                 </div>
                 <div class="control-group">
@@ -587,9 +538,7 @@
             </div>
 
             <div class="sim-display">
-                <div class="canvas-wrapper">
-                    <canvas id="ml-canvas" width="380" height="240" style="cursor: crosshair;"></canvas>
-                </div>
+                <canvas id="ml-canvas" width="380" height="240"></canvas>
                 <div class="sim-metrics">
                     <div class="metric-card">
                         <div class="stat-label">Model Accuracy</div>
@@ -600,27 +549,24 @@
                         <div class="metric-val" id="ml-precision" style="color: var(--accent-purple);">93.6%</div>
                     </div>
                     <div class="metric-card">
-                        <div class="stat-label">Click Action</div>
-                        <div class="metric-val" style="color: var(--accent-cyan); font-size: 1.1rem;">Plot Points</div>
+                        <div class="stat-label">Sample Size</div>
+                        <div class="metric-val" style="color: var(--accent-cyan);">75 pts</div>
                     </div>
                     <div class="metric-card">
-                        <div class="stat-label">Complexity</div>
-                        <div class="metric-val" style="color: var(--accent-emerald); font-size: 1.2rem;">O(N log N)
-                        </div>
+                        <div class="stat-label">Algorithm Complexity</div>
+                        <div class="metric-val" style="color: var(--accent-emerald); font-size: 1.2rem;">O(N log N)</div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- 3. Big Data Pipeline Flow Visualizer with Animated Canvas -->
+        <!-- Big Data Pipeline Visualizer -->
         <div class="simulator-box">
-            <div
-                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 10px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 10px;">
                 <h3 style="font-size: 1.4rem; color: var(--accent-cyan);">
                     <i class="fas fa-network-wired"></i> 3. Big Data Hadoop / MapReduce Pipeline Engine
                 </h3>
-                <button class="btn-cyber btn-cyber-primary" id="run-bigdata-btn"
-                    style="padding: 8px 18px; font-size: 0.85rem;">
+                <button class="btn-cyber btn-cyber-primary" id="run-bigdata-btn" style="padding: 8px 18px; font-size: 0.85rem;">
                     <i class="fas fa-play"></i> Execute MapReduce Job
                 </button>
             </div>
@@ -637,14 +583,7 @@
                 <div class="pipeline-step">5. Reducers & Output</div>
             </div>
 
-            <!-- Particle Channel Canvas -->
-            <div style="margin: 15px 0;">
-                <canvas id="bigdata-canvas" width="750" height="50"
-                    style="width: 100%; height: 50px; background: rgba(3, 7, 18, 0.6); border-radius: 8px; border: 1px solid var(--border-cyan);"></canvas>
-            </div>
-
-            <div id="bigdata-status"
-                style="font-family: var(--font-mono); font-size: 0.9rem; color: var(--accent-cyan); text-align: center; margin-top: 10px;">
+            <div id="bigdata-status" style="font-family: var(--font-mono); font-size: 0.9rem; color: var(--accent-cyan); text-align: center; margin-top: 15px;">
                 Ready to trigger batch MapReduce workflow...
             </div>
         </div>
@@ -653,7 +592,7 @@
     <!-- Contact Section -->
     <section id="contact">
         <div class="section-header">
-
+            <span class="tag">// GET IN TOUCH</span>
             <h2>Connect & Collaborate</h2>
         </div>
 
@@ -661,8 +600,7 @@
             <div class="contact-info-list">
                 <h3>Contact Information</h3>
                 <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 10px;">
-                    Feel free to reach out for opportunities in Java Development, Data Science, Machine Learning, or
-                    Software Engineering.
+                    Feel free to reach out for opportunities in Java Development, Data Science, Machine Learning, or Software Engineering.
                 </p>
 
                 <div class="contact-item">
@@ -685,14 +623,12 @@
                     <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
                     <div class="contact-details">
                         <h4>LinkedIn Profile</h4>
-                        <a href="https://www.linkedin.com/in/rashi-rai-7673bb291/" target="_blank"
-                            rel="noopener">linkedin.com/in/rashi-rai-7673bb291</a>
+                        <a href="https://www.linkedin.com/in/rashi-rai-7673bb291/" target="_blank" rel="noopener">linkedin.com/in/rashi-rai-7673bb291</a>
                     </div>
                 </div>
 
                 <div class="contact-item">
-                    <div class="contact-icon" style="color: var(--accent-orange); border-color: var(--border-orange);">
-                        <i class="fab fa-github"></i></div>
+                    <div class="contact-icon" style="color: var(--accent-orange); border-color: var(--border-orange);"><i class="fab fa-github"></i></div>
                     <div class="contact-details">
                         <h4>GitHub Profile</h4>
                         <a href="https://github.com/" target="_blank" rel="noopener">github.com/rashi-rai</a>
@@ -700,8 +636,7 @@
                 </div>
             </div>
 
-            <form class="contact-form"
-                onsubmit="event.preventDefault(); alert('Thank you! Rashi has received your message.');">
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Rashi has received your message.');">
                 <div class="form-group">
                     <label for="name">Your Name</label>
                     <input type="text" id="name" required placeholder="Enter your full name">
@@ -712,11 +647,9 @@
                 </div>
                 <div class="form-group">
                     <label for="message">Message</label>
-                    <textarea id="message" rows="4" required
-                        placeholder="State your query or Java/Data Science opportunity..."></textarea>
+                    <textarea id="message" rows="4" required placeholder="State your query or Java/Data Science opportunity..."></textarea>
                 </div>
-                <button type="submit" class="btn-cyber btn-cyber-primary"
-                    style="justify-content: center; margin-top: 10px;">
+                <button type="submit" class="btn-cyber btn-cyber-primary" style="justify-content: center; margin-top: 10px;">
                     <i class="fas fa-paper-plane"></i> Send Message
                 </button>
             </form>
@@ -729,6 +662,7 @@
     </footer>
 
     <!-- App Scripts -->
+    <script src="launch.js"></script>
     <script src="audio.js"></script>
     <script src="scene3d.js"></script>
     <script src="terminal.js"></script>
@@ -766,7 +700,7 @@
         // Skills Filter Function
         function filterSkills(category) {
             if (window.soundEngine) window.soundEngine.playClick();
-
+            
             document.querySelectorAll('.skill-tab').forEach(tab => {
                 tab.classList.remove('active');
                 if (tab.getAttribute('data-category') === category) {
