@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Custom GitHub Cosmos / Glassmorphism Styles -->
-    <link rel="stylesheet" href="style.css?v=2.2">
+    <link rel="stylesheet" href="style.css?v=3.0">
 
     <!-- Three.js 3D WebGL Library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -482,6 +482,10 @@
         <div class="certificates-grid">
             <!-- Certificate 1: Infosys Springboard DSA -->
             <div class="glass-card cert-card">
+                <div class="cert-thumb-preview" onclick="openCertModal('infosys-dsa-java')">
+                    <img src="assets/certificates/infosys_dsa_java.png" alt="Infosys DSA Certificate" class="cert-thumb-img">
+                    <div class="cert-thumb-overlay"><i class="fas fa-search-plus"></i> View Full Image</div>
+                </div>
                 <div class="cert-header">
                     <div class="cert-badge-icon" style="background: rgba(249, 115, 22, 0.15); color: var(--accent-orange); border-color: var(--border-orange);">
                         <i class="fab fa-java"></i>
@@ -512,6 +516,10 @@
 
             <!-- Certificate 2: AICTE Gen AI Internship -->
             <div class="glass-card cert-card">
+                <div class="cert-thumb-preview" onclick="openCertModal('aicte-aws-genai')">
+                    <img src="assets/certificates/aicte_genai_internship.png" alt="AICTE Gen AI Internship Certificate" class="cert-thumb-img">
+                    <div class="cert-thumb-overlay"><i class="fas fa-search-plus"></i> View Full Image</div>
+                </div>
                 <div class="cert-header">
                     <div class="cert-badge-icon" style="background: rgba(56, 189, 248, 0.15); color: var(--accent-cyan); border-color: var(--border-cyan);">
                         <i class="fas fa-brain"></i>
@@ -542,6 +550,10 @@
 
             <!-- Certificate 3: AWS Cloud Architecting -->
             <div class="glass-card cert-card">
+                <div class="cert-thumb-preview" onclick="openCertModal('aws-cloud-architecting')">
+                    <img src="assets/certificates/aws_cloud_architecting.png" alt="AWS Cloud Architecting Certificate" class="cert-thumb-img">
+                    <div class="cert-thumb-overlay"><i class="fas fa-search-plus"></i> View Full Image</div>
+                </div>
                 <div class="cert-header">
                     <div class="cert-badge-icon" style="background: rgba(168, 85, 247, 0.15); color: var(--accent-purple); border-color: var(--border-purple);">
                         <i class="fab fa-aws"></i>
@@ -572,6 +584,10 @@
 
             <!-- Certificate 4: AWS ML for NLP -->
             <div class="glass-card cert-card">
+                <div class="cert-thumb-preview" onclick="openCertModal('aws-ml-nlp')">
+                    <img src="assets/certificates/aws_ml_nlp.png" alt="AWS ML NLP Certificate" class="cert-thumb-img">
+                    <div class="cert-thumb-overlay"><i class="fas fa-search-plus"></i> View Full Image</div>
+                </div>
                 <div class="cert-header">
                     <div class="cert-badge-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald); border-color: rgba(16, 185, 129, 0.3);">
                         <i class="fas fa-robot"></i>
@@ -811,11 +827,11 @@
     </footer>
 
     <!-- App Scripts -->
-    <script src="launch.js?v=2.2"></script>
-    <script src="audio.js?v=2.2"></script>
-    <script src="scene3d.js?v=2.2"></script>
-    <script src="terminal.js?v=2.2"></script>
-    <script src="simulators.js?v=2.2"></script>
+    <script src="launch.js?v=3.0"></script>
+    <script src="audio.js?v=3.0"></script>
+    <script src="scene3d.js?v=3.0"></script>
+    <script src="terminal.js?v=3.0"></script>
+    <script src="simulators.js?v=3.0"></script>
 
     <script>
         function navTo(sectionId) {
@@ -981,167 +997,26 @@
             'infosys-dsa-java': {
                 title: 'Data Structures and Algorithms using Java',
                 issuer: 'Infosys Springboard • Digital Academy',
-                verifyUrl: 'https://validate.onwingspan.com',
-                html: `
-                    <div class="cert-doc infosys-theme">
-                        <div class="cert-doc-header">
-                            <div class="cert-doc-logo-brand">
-                                <span class="infosys-logo-text">Infosys<sup>®</sup></span>
-                                <span class="infosys-tagline">Navigate your next</span>
-                            </div>
-                        </div>
-                        <div class="cert-doc-banner">COURSE COMPLETION CERTIFICATE</div>
-                        <div class="cert-doc-awarded-to">The certificate is awarded to</div>
-                        <div class="cert-doc-recipient">Rashi Rai</div>
-                        <div class="cert-doc-reason">for successfully completing the course</div>
-                        <div class="cert-doc-course-title">Data Structures and Algorithms using Java</div>
-                        <div class="cert-doc-date">on April 3, 2026</div>
-
-                        <div class="cert-doc-footer-row">
-                            <div class="cert-doc-qr-box">
-                                <div class="qr-code-placeholder"><i class="fas fa-qrcode"></i></div>
-                                <div class="qr-subtext">Issued on: Friday, April 3, 2026<br>To verify, scan code at <a href="https://validate.onwingspan.com" target="_blank">validate.onwingspan.com</a></div>
-                            </div>
-                            <div class="cert-doc-center-brand">
-                                <div class="digital-academy-badge"><span class="digi-text">DIGITAL</span> ACADEMY</div>
-                                <div class="springboard-text">Infosys Springboard</div>
-                                <div class="cert-congrats">Congratulations! You make us proud!</div>
-                            </div>
-                            <div class="cert-doc-signature-box">
-                                <div class="signature-line">Thirumala Arohi</div>
-                                <div class="sig-name">Thirumala Arohi</div>
-                                <div class="sig-title">Senior Vice President and Head<br>Education, Training & Assessment (ETA)<br>Infosys Limited</div>
-                            </div>
-                        </div>
-                    </div>
-                `
+                imgSrc: 'assets/certificates/infosys_dsa_java.png',
+                verifyUrl: 'https://validate.onwingspan.com'
             },
             'aicte-aws-genai': {
                 title: 'Gen AI 10-Week Virtual Internship',
                 issuer: 'AICTE • Ministry of Education • EduSkills • AWS Academy',
-                verifyUrl: 'https://validate.onwingspan.com',
-                html: `
-                    <div class="cert-doc aicte-theme">
-                        <div class="aicte-doc-top-logos">
-                            <div class="gov-logo"><i class="fas fa-landmark"></i> शिक्षा मंत्रालय<br>MINISTRY OF EDUCATION</div>
-                            <div class="aicte-seal"><i class="fas fa-university"></i> AICTE</div>
-                            <div class="nat-intern"><i class="fas fa-flag"></i> NATIONAL INTERNSHIP PORTAL</div>
-                            <div class="eduskills-logo"><i class="fas fa-graduation-cap"></i> EduSkills<sup>®</sup></div>
-                        </div>
-
-                        <div class="aicte-badge-seal">
-                            <div class="seal-inner">★ 2026 ★<br>VIRTUAL INTERNSHIP</div>
-                        </div>
-
-                        <h1 class="aicte-cert-heading">Certificate of Virtual Internship</h1>
-
-                        <div class="aicte-recipient-box">
-                            <h2>Rashi Rai</h2>
-                            <p class="institution-name">Axis Institute of Technology & Management</p>
-                        </div>
-
-                        <p class="aicte-success-text">has successfully completed the 10-weeks</p>
-                        <h3 class="aicte-program-title">Gen AI Virtual Internship</h3>
-                        <p class="aicte-duration">During January - March 2026</p>
-                        <p class="aicte-wishes">May this Internship learning propel you toward a bright and successful career.</p>
-
-                        <div class="aws-provider">
-                            Curriculum Provided by:
-                            <div class="aws-logo-text"><i class="fab fa-aws"></i> aws academy</div>
-                        </div>
-
-                        <div class="aicte-footer-signatures">
-                            <div class="sig-col">
-                                <div class="sig-person">Dr. Buddha Chandrasekhar</div>
-                                <div class="sig-desig">Chief Coordinating Officer (CCO)<br>AICTE, Ministry of Education</div>
-                            </div>
-                            <div class="sig-col qr-col">
-                                <div class="qr-code-placeholder" style="margin: 0 auto 6px auto;"><i class="fas fa-qrcode"></i></div>
-                                <div class="cert-ids">Certificate ID: 4b568cd65f876b2173b3<br>Student ID: STU6699111779c0f1721307415</div>
-                            </div>
-                            <div class="sig-col">
-                                <div class="sig-person">Shubhajit Jagadev</div>
-                                <div class="sig-desig">Chief Executive Officer (CEO)<br>EduSkills</div>
-                            </div>
-                        </div>
-
-                        <div class="grade-banner">GRADE - O (Outstanding): 90-100</div>
-                    </div>
-                `
+                imgSrc: 'assets/certificates/aicte_genai_internship.png',
+                verifyUrl: 'https://validate.onwingspan.com'
             },
             'aws-cloud-architecting': {
                 title: 'AWS Academy Graduate - Cloud Architecting',
                 issuer: 'AWS Academy • Credly Digital Badge',
-                verifyUrl: 'https://www.credly.com/go/JATc8Hrb',
-                html: `
-                    <div class="cert-doc aws-theme">
-                        <div class="aws-doc-header">
-                            <div class="aws-brand"><i class="fab fa-aws"></i> aws <span>academy</span></div>
-                        </div>
-
-                        <div class="aws-doc-body">
-                            <h1 class="aws-recipient">Rashi Rai</h1>
-                            <div class="aws-cert-for">Certificate of Completion for</div>
-                            <h2 class="aws-course-name">AWS Academy Graduate - Cloud Architecting - Training Badge</h2>
-                            
-                            <div class="aws-meta-row">
-                                <div class="aws-meta-item">
-                                    <span class="meta-label">Course hours completed</span>
-                                    <span class="meta-value">60 hours</span>
-                                </div>
-                                <div class="aws-meta-item">
-                                    <span class="meta-label">Issued on</span>
-                                    <span class="meta-value">08/08/2026</span>
-                                </div>
-                            </div>
-
-                            <div class="aws-badge-box">
-                                <i class="fas fa-cloud"></i>
-                                <div>
-                                    <strong>Digital Badge Issued via Credly</strong>
-                                    <p><a href="https://www.credly.com/go/JATc8Hrb" target="_blank">https://www.credly.com/go/JATc8Hrb</a></p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                `
+                imgSrc: 'assets/certificates/aws_cloud_architecting.png',
+                verifyUrl: 'https://www.credly.com/go/JATc8Hrb'
             },
             'aws-ml-nlp': {
                 title: 'AWS Academy Graduate - Machine Learning for NLP',
                 issuer: 'AWS Academy • Credly Digital Badge',
-                verifyUrl: 'https://www.credly.com/go/XXJQD9N0',
-                html: `
-                    <div class="cert-doc aws-theme">
-                        <div class="aws-doc-header">
-                            <div class="aws-brand"><i class="fab fa-aws"></i> aws <span>academy</span></div>
-                        </div>
-
-                        <div class="aws-doc-body">
-                            <h1 class="aws-recipient">Rashi Rai</h1>
-                            <div class="aws-cert-for">Certificate of Completion for</div>
-                            <h2 class="aws-course-name">AWS Academy Graduate - Machine Learning for Natural Language Processing - Training Badge</h2>
-                            
-                            <div class="aws-meta-row">
-                                <div class="aws-meta-item">
-                                    <span class="meta-label">Course hours completed</span>
-                                    <span class="meta-value">20 hours</span>
-                                </div>
-                                <div class="aws-meta-item">
-                                    <span class="meta-label">Issued on</span>
-                                    <span class="meta-value">04/02/2026</span>
-                                </div>
-                            </div>
-
-                            <div class="aws-badge-box">
-                                <i class="fas fa-robot"></i>
-                                <div>
-                                    <strong>Digital Badge Issued via Credly</strong>
-                                    <p><a href="https://www.credly.com/go/XXJQD9N0" target="_blank">https://www.credly.com/go/XXJQD9N0</a></p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                `
+                imgSrc: 'assets/certificates/aws_ml_nlp.png',
+                verifyUrl: 'https://www.credly.com/go/XXJQD9N0'
             }
         };
 
@@ -1152,7 +1027,11 @@
 
             document.getElementById('cert-modal-title').textContent = cert.title;
             document.getElementById('cert-modal-issuer').textContent = cert.issuer;
-            document.getElementById('cert-modal-body').innerHTML = cert.html;
+            document.getElementById('cert-modal-body').innerHTML = `
+                <div class="cert-image-view-box">
+                    <img src="${cert.imgSrc}" alt="${cert.title}" class="cert-full-image" />
+                </div>
+            `;
             
             const verifyBtn = document.getElementById('cert-modal-verify-btn');
             if (verifyBtn) {
