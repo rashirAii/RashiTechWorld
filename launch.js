@@ -1,12 +1,14 @@
 /**
- * Rashi Rai - Minimal & Elegant Launching Logo Engine
- * Simple, fast, clean splash preloader.
+ * RashiTechWorld - Launching Logo Engine
+ * High-tech animated splash preloader and logo launcher for RashiTechWorld.
  */
 
 class SimpleCosmosLaunchEngine {
     constructor() {
         this.overlay = document.getElementById('launch-overlay');
         this.progressFill = document.getElementById('launch-progress-fill');
+        this.progressPercent = document.getElementById('launch-progress-percent');
+        this.statusText = document.getElementById('launch-status-text');
         this.isLaunched = false;
         
         this.startLoading();
@@ -26,8 +28,15 @@ class SimpleCosmosLaunchEngine {
     startLoading() {
         document.body.classList.add('loading-active');
         
-        const duration = 1600; // Fast 1.6 seconds transition
+        const duration = 1800; // Smooth 1.8 seconds transition
         const startTime = performance.now();
+        
+        const statusSteps = [
+            "Initializing RashiTechWorld...",
+            "Loading 3D WebGL Canvas...",
+            "Connecting Java & Data Engines...",
+            "RashiTechWorld Ready!"
+        ];
 
         const step = (now) => {
             if (this.isLaunched) return;
@@ -39,10 +48,19 @@ class SimpleCosmosLaunchEngine {
                 this.progressFill.style.width = `${progress}%`;
             }
 
+            if (this.progressPercent) {
+                this.progressPercent.textContent = `${progress}%`;
+            }
+
+            if (this.statusText) {
+                const stepIdx = Math.min(statusSteps.length - 1, Math.floor((progress / 100) * statusSteps.length));
+                this.statusText.textContent = statusSteps[stepIdx];
+            }
+
             if (progress < 100) {
                 requestAnimationFrame(step);
             } else {
-                setTimeout(() => this.launchPortfolio(), 150);
+                setTimeout(() => this.launchPortfolio(), 250);
             }
         };
 
@@ -70,6 +88,8 @@ class SimpleCosmosLaunchEngine {
         if (!this.overlay) return;
         this.isLaunched = false;
         if (this.progressFill) this.progressFill.style.width = '0%';
+        if (this.progressPercent) this.progressPercent.textContent = '0%';
+        if (this.statusText) this.statusText.textContent = 'Initializing RashiTechWorld...';
 
         this.overlay.style.display = 'flex';
         this.overlay.classList.remove('launch-hide');

@@ -1041,7 +1041,7 @@ footer span {
 }
 
 /* ==========================================================================
-   SIMPLE & ELEGANT LAUNCHING LOGO PRELOADER
+   RASHITECHWORLD LAUNCHING LOGO PRELOADER
    ========================================================================== */
 body.loading-active {
     overflow: hidden !important;
@@ -1073,103 +1073,206 @@ body.loading-active {
     visibility: hidden;
 }
 
-.simple-launch-content {
+.rtw-launch-content {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 1.2rem;
     text-align: center;
-    animation: simpleFadeIn 0.6s ease-out forwards;
+    animation: rtwFadeIn 0.8s ease-out forwards;
+    padding: 2rem;
 }
 
-@keyframes simpleFadeIn {
-    0% { opacity: 0; transform: scale(0.95); }
+@keyframes rtwFadeIn {
+    0% { opacity: 0; transform: scale(0.92); }
     100% { opacity: 1; transform: scale(1); }
 }
 
-/* Minimalist Glowing Java Logo */
-.simple-logo-box {
+/* RashiTechWorld Logo Badge & Cosmic Orbit Rings */
+.rtw-logo-wrapper {
     position: relative;
-    width: 90px;
-    height: 90px;
+    width: 130px;
+    height: 130px;
     display: flex;
     align-items: center;
     justify-content: center;
     margin-bottom: 0.5rem;
 }
 
-.simple-logo-box i {
-    font-size: 3.8rem;
+.rtw-logo-box {
+    position: relative;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: rgba(15, 23, 42, 0.85);
+    border: 2px solid var(--accent-orange);
+    box-shadow: 0 0 30px rgba(249, 115, 22, 0.6), inset 0 0 15px rgba(249, 115, 22, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    backdrop-filter: blur(8px);
+}
+
+.rtw-main-icon {
+    font-size: 3.4rem;
     color: var(--accent-orange);
-    filter: drop-shadow(0 0 18px rgba(249, 115, 22, 0.8));
+    filter: drop-shadow(0 0 14px rgba(249, 115, 22, 0.95));
     animation: logoGlowPulse 2s ease-in-out infinite alternate;
 }
 
-.simple-pulse-ring {
+.rtw-sub-icon {
     position: absolute;
-    width: 90px;
-    height: 90px;
-    border: 2px solid rgba(249, 115, 22, 0.4);
+    bottom: -2px;
+    right: -2px;
+    font-size: 1.1rem;
+    color: var(--accent-cyan);
+    background: #090d16;
     border-radius: 50%;
-    animation: minimalPulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    padding: 4px;
+    border: 1px solid var(--accent-cyan);
+    box-shadow: 0 0 10px var(--accent-cyan);
+}
+
+.rtw-orbit-ring {
+    position: absolute;
+    border-radius: 50%;
     pointer-events: none;
 }
 
+.rtw-orbit-1 {
+    width: 115px;
+    height: 115px;
+    border: 2px dashed rgba(56, 189, 248, 0.6);
+    animation: rtwSpin 8s linear infinite;
+}
+
+.rtw-orbit-2 {
+    width: 135px;
+    height: 135px;
+    border: 1px solid rgba(249, 115, 22, 0.3);
+    border-top-color: var(--accent-orange);
+    border-bottom-color: var(--accent-cyan);
+    animation: rtwSpinReverse 6s linear infinite;
+}
+
 @keyframes logoGlowPulse {
-    0% { transform: scale(1); filter: drop-shadow(0 0 14px rgba(249, 115, 22, 0.6)); }
-    100% { transform: scale(1.06); filter: drop-shadow(0 0 26px rgba(249, 115, 22, 0.95)) drop-shadow(0 0 10px rgba(56, 189, 248, 0.6)); }
+    0% { transform: scale(1); filter: drop-shadow(0 0 12px rgba(249, 115, 22, 0.6)); }
+    100% { transform: scale(1.08); filter: drop-shadow(0 0 28px rgba(249, 115, 22, 1)) drop-shadow(0 0 12px rgba(56, 189, 248, 0.8)); }
 }
 
-@keyframes minimalPulse {
-    0% { transform: scale(0.9); opacity: 0.8; }
-    100% { transform: scale(1.45); opacity: 0; }
+@keyframes rtwSpin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
 }
 
-/* Minimalist Typography */
-.simple-launch-title {
+@keyframes rtwSpinReverse {
+    0% { transform: rotate(360deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* RashiTechWorld Typography */
+.rtw-launch-brand {
     font-family: var(--font-sans);
-    font-size: 1.7rem;
-    font-weight: 700;
-    letter-spacing: 5px;
-    color: #ffffff;
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: 4px;
     text-transform: uppercase;
+    line-height: 1.2;
 }
 
-.simple-launch-subtitle {
+.rtw-brand-highlight {
+    color: var(--accent-orange);
+    text-shadow: 0 0 20px rgba(249, 115, 22, 0.8), 0 0 40px rgba(249, 115, 22, 0.4);
+}
+
+.rtw-brand-light {
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.7);
+}
+
+.rtw-launch-subtitle {
     font-family: var(--font-mono);
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     color: var(--accent-cyan);
-    letter-spacing: 2px;
+    letter-spacing: 3px;
     opacity: 0.9;
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
 }
 
-/* Thin Sleek Progress Line */
-.simple-progress-bar {
-    width: 160px;
-    height: 3px;
+/* RashiTechWorld Progress & Status */
+.rtw-progress-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 270px;
+    margin-top: 0.5rem;
+}
+
+.rtw-progress-bar {
+    width: 100%;
+    height: 4px;
     background: rgba(255, 255, 255, 0.1);
-    border-radius: 3px;
+    border-radius: 4px;
     overflow: hidden;
-    margin-top: 0.8rem;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
 }
 
-.simple-progress-fill {
+.rtw-progress-fill {
     width: 0%;
     height: 100%;
-    background: linear-gradient(90deg, var(--accent-orange), var(--accent-cyan));
-    box-shadow: 0 0 10px var(--accent-orange);
-    border-radius: 3px;
-    transition: width 0.1s linear;
+    background: linear-gradient(90deg, var(--accent-orange), var(--accent-cyan), var(--accent-purple));
+    box-shadow: 0 0 12px var(--accent-orange);
+    border-radius: 4px;
+    transition: width 0.08s linear;
 }
 
-.simple-click-hint {
+.rtw-progress-info {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--text-muted);
+}
+
+.rtw-status-text {
+    color: var(--text-muted);
+}
+
+.rtw-percent-text {
+    color: var(--accent-orange);
+    font-weight: 600;
+}
+
+/* Click Button Badge */
+.rtw-click-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 22px;
+    border-radius: 20px;
+    background: rgba(249, 115, 22, 0.15);
+    border: 1px solid var(--border-orange);
+    color: var(--accent-orange);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
     letter-spacing: 1px;
-    margin-top: 0.3rem;
-    opacity: 0.6;
+    margin-top: 0.6rem;
+    transition: var(--transition);
+    animation: rtwPulseBtn 2s infinite alternate;
+}
+
+@keyframes rtwPulseBtn {
+    0% { transform: scale(1); box-shadow: 0 0 5px rgba(249, 115, 22, 0.2); }
+    100% { transform: scale(1.04); box-shadow: 0 0 15px rgba(249, 115, 22, 0.5); }
+}
+
+.rtw-click-btn:hover {
+    background: var(--accent-orange);
+    color: #fff;
 }
 
 
