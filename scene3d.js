@@ -242,6 +242,7 @@ class PortfolioCosmosScene {
             'skills': { x: 3.5, y: -1.5, z: 14 },
             'terminal-section': { x: 0, y: 0, z: 11 },
             'projects': { x: 0, y: -4, z: 16 },
+            'certificates': { x: -2.5, y: -2, z: 15 },
             'simulators': { x: 2, y: -3, z: 15 },
             'contact': { x: 0, y: 2, z: 17 }
         };
